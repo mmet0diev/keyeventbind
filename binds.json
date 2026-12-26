@@ -1,0 +1,43 @@
+{
+  "6": [
+    {
+      "type": "key",
+      "value": "down",
+      "delay": 0.08
+    },
+    {
+      "type": "key",
+      "value": "4",
+      "delay": 0.08
+    },
+    {
+      "type": "key",
+      "value": "up",
+      "delay": 0.05
+    }
+  ],
+  "7": [
+    {
+      "type": "key",
+      "value": "down",
+      "delay": 0.08
+    },
+    {
+      "type": "key",
+      "value": "5",
+      "delay": 0.08
+    },
+    {
+      "type": "key",
+      "value": "up",
+      "delay": 0.05
+    }
+  ],
+  "8": [
+    {
+      "type": "key",
+      "value": "",
+      "delay": 0.08
+    }
+  ]
+}
