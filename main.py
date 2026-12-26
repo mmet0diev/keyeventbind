@@ -66,9 +66,14 @@ class CompactSequencerApp:
         if not BINDS_FILE.exists():
             sample = {
                 "6": [
-                    {"type": "key", "value": "up", "delay": 0.08},
-                    {"type": "key", "value": "4", "delay": 0.08},
-                    {"type": "key", "value": "down", "delay": 0.05},
+                    {"type": "key", "value": "up", "delay": 0.04},
+                    {"type": "key", "value": "4", "delay": 0.04},
+                    {"type": "key", "value": "down", "delay": 0.02},
+                ],
+                "7": [
+                    {"type": "key", "value": "up", "delay": 0.04},
+                    {"type": "key", "value": "5", "delay": 0.04},
+                    {"type": "key", "value": "down", "delay": 0.02},
                 ]
             }
             BINDS_FILE.write_text(json.dumps(sample, indent=2), encoding="utf-8")
@@ -179,7 +184,7 @@ class CompactSequencerApp:
             if key in data:
                 messagebox.showwarning("Exists", f"'{key}' is already in binds.json.")
                 return
-            data[key] = [{"type": "key", "value": "", "delay": 0.08}]
+            data[key] = [{"type": "key", "value": "", "delay": 0.04}]
             self._write_binds_file(data)
         except Exception as exc:
             messagebox.showerror("Save failed", str(exc))
