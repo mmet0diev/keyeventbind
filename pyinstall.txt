@@ -1,0 +1,1 @@
+pyinstaller --noconfirm --onefile --windowed --icon=keybind_icon.ico --add-data "keybind_icon.ico;." --name keyeventbind main.py

@@ -8,6 +8,13 @@ from tkinter import messagebox, simpledialog
 import keyboard
 import pyautogui
 
+import sys
+from pathlib import Path
+
+def resource_path(rel: str) -> str:
+    base = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent))
+    return str(base / rel)
+
 pyautogui.FAILSAFE = True
 BINDS_FILE = Path("binds.json")
 
@@ -15,6 +22,14 @@ BINDS_FILE = Path("binds.json")
 class CompactSequencerApp:
     def __init__(self, root: tk.Tk):
         self.root = root
+        
+        ico = resource_path("keybind_icon.ico")
+        if Path(ico).exists():
+            try:
+                root.iconbitmap(ico)
+            except Exception:
+                pass
+        
         self.root.title("Binds Sequencer")
         self.root.geometry("410x295")
 
