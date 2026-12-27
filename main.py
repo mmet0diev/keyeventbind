@@ -81,14 +81,14 @@ class CompactSequencerApp:
         if not BINDS_FILE.exists():
             sample = {
                 "6": [
-                    {"type": "key", "value": "up", "delay": 0.04},
+                    {"type": "key", "value": "down", "delay": 0.04},
                     {"type": "key", "value": "4", "delay": 0.04},
-                    {"type": "key", "value": "down", "delay": 0.02},
+                    {"type": "key", "value": "up", "delay": 0.02},
                 ],
                 "7": [
-                    {"type": "key", "value": "up", "delay": 0.04},
+                    {"type": "key", "value": "down", "delay": 0.04},
                     {"type": "key", "value": "5", "delay": 0.04},
-                    {"type": "key", "value": "down", "delay": 0.02},
+                    {"type": "key", "value": "up", "delay": 0.02},
                 ]
             }
             BINDS_FILE.write_text(json.dumps(sample, indent=2), encoding="utf-8")
